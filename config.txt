@@ -1,0 +1,33 @@
+# Iris AI Agent - Configuration
+
+# ============== PHONE NUMBERS ==============
+# Your Twilio phone number: get from twilio.com
+IRIS_PHONE_NUMBER=
+# Your personal phone number to receive calls/SMS
+MY_PHONE_NUMBER=
+
+# ============== TWILIO ==============
+# Get from twilio.com (free account available)
+TWILIO_ACCOUNT_SID=
+TWILIO_AUTH_TOKEN=
+
+# ============== AI ==============
+AI_PROVIDER=ollama
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=gemma3:1b
+OPENAI_API_KEY=
+
+# ============== URLs ==============
+# For local testing use: http://localhost:5001
+# For external access, update after deploying
+SERVER_URL=http://0.0.0.0:5001
+SERVER_PORT=5001
+WEBHOOK_URL=
+
+# ============== APP ==============
+APP_SECRET=iris-secret-key
+
+
+# ============== SUPABASE ==============
+SUPABASE_URL=https://prmpnnylrcmwixggwiei.supabase.co
+SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBybXBubnlscmNtd2l4Z2d3aWVpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA3MDMxMjYsImV4cCI6MjA4NjI3OTEyNn0.b8o045ZaMT4xIc2igw0mmF6Isp70gZQ3nNmMPOSXUks
